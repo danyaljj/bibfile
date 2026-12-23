@@ -25,6 +25,14 @@ Your task is to assign topic tags to one or more papers by Daniel Khashabi in `r
    - `Long-context`
    - `Embodied`
    - `Continual Learning`
+   - `Generation`
+   - `Efficiency`
+   - `Uncertainty`
+   - `Question Answering`
+   - `Resource`
+   - `Theory`
+
+   `Resource`: only when releasing software, data or a knowledge base is the main contribution. `Theory`: only when a formal result is the main contribution.
 
 4. Preserve any existing tags already in the field (e.g. `selected`). Add the new topic tags alongside them. Use comma-separated values inside the `tags = {...}` field.
 

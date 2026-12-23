@@ -8,7 +8,7 @@ The repository automatically styles and sorts the items.
 
 Papers authored by Daniel Khashabi have a `tags` field with topic labels used for filtering on the publication page. Valid tags:
 
-`Reasoning`, `Evaluation`, `Model Training`, `Safety`, `Retrieval`, `AI + Humans`, `AI for Science`, `Agents`, `Interpretability`, `Grounding`, `Multimodal`, `Multilingual`, `Long-context`, `Embodied`
+`Reasoning`, `Evaluation`, `Model Training`, `Safety`, `Retrieval`, `AI + Humans`, `AI for Science`, `Agents`, `Interpretability`, `Grounding`, `Multimodal`, `Multilingual`, `Long-context`, `Embodied`, `Continual Learning`, `Generation`, `Efficiency`, `Uncertainty`, `Question Answering`, `Resource`, `Theory`
 
 When adding a new Khashabi paper, run the following Claude Code slash command to assign tags automatically:
 
